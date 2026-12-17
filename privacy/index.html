@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bədən: məxfilik siyasəti</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; color: #1d2433; background: #fff; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.05rem; margin: 28px 0 6px; }
+  p { margin: 0 0 12px; }
+  .meta { color: #5b6475; font-size: .9rem; margin-bottom: 24px; }
+  a { color: #1f5fbf; word-break: break-word; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e4e8ef; background: #11151c; }
+    .meta { color: #9aa3b2; }
+    a { color: #7fb0ff; }
+  }
+</style>
+</head>
+<body>
+<h1>Bədən tətbiqinin məxfilik siyasəti</h1>
+<p class="meta">Son yenilənmə: 17 dekabr 2026. Tətbiqin müəllifi: Elgun Shukurov. Əlaqə: <a href="mailto:destek@beden.elgunshukurov.com">destek@beden.elgunshukurov.com</a></p>
+
+<h2>1. Bu tətbiq nədir</h2>
+<p>Bədən laborator analiz nəticələrinizi telefonunuzda saxlayır, 3D bədəndə orqanların vəziyyətini göstərir və göstəriciləri sadə azərbaycan dilində izah edir. Bədən tibbi cihaz deyil, diaqnoz qoymur və müalicə tövsiyə etmir. Nəticələri həkiminizlə müzakirə edin.</p>
+
+<h2>2. Hansı məlumat işlənir</h2>
+<p>Analiz göstəriciləri (ad, qiymət, vahid, istinad aralığı, tarix, laboratoriya), analiz blankının şəkli və ya PDF faylı, istədiyiniz xatırlatma qeydləri, təsadüfi quraşdırma nömrəsi (hesab yoxdur) və dəvət kodu.</p>
+
+<h2>3. Analiz blankı Claude API-ə (Anthropic) göndərilir</h2>
+<p>Blankı kameradan çəkəndə və ya fayl seçəndə şəkil və ya PDF bizim serverimiz vasitəsilə <strong>Anthropic şirkətinin Claude API xidmətinə</strong> göndərilir ki, göstəricilər oxunsun. Blankın özündə adınız, doğum tarixiniz və ya başqa şəxsi məlumat varsa, fayl bütövlükdə göndərilir (tətbiq bu sahələri çıxarmır və saxlamır, amma fayl bütöv ötürülür). Şəkillər göndərilməzdən əvvəl kiçildilir və metadata (məsələn yer məlumatı) silinir. Nəticəni siz təsdiqləməyincə heç nə yadda saxlanmır. Saxlama müddəti üçün 6-cı bəndə baxın.</p>
+
+<h2>4. İzah üçün göndərilən məlumat</h2>
+<p>"Ətraflı izah" istəyəndə yalnız adsız göstərici məlumatı göndərilir: göstərici kodu və adı, qiymət, vahid, aralıq, status və tarix. Adınız, laboratoriyanın adı və şəkil göndərilmir. Saxlama müddəti üçün 6-cı bəndə baxın.</p>
+
+<h2>5. Serverimiz nə edir</h2>
+<p>Server yalnız ötürücüdür: analiz məlumatı bazada saxlanmır, fayllar diskə yazılmır, sorğunun məzmunu loglanmır. Qeydlərdə yalnız texniki məlumat var (sorğunun vaxtı, ölçü kateqoriyası, xəta kodu).</p>
+
+<h2>6. Anthropic-də saxlanma</h2>
+<p>Anthropic bu məlumatı 30 gün ərzində silir və onu modellərini öyrətmək üçün istifadə etmir. Təhlükəsizlik sistemi sui-istifadə şübhəsi ilə işarələdiyi sorğular 2 ilə qədər saxlanıla bilər. Biz onlarla xüsusi "sıfır saxlama" razılaşması bağlamamışıq. Onların saxlama qaydası: <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">privacy.claude.com</a>. Məlumat Azərbaycandan kənara, o cümlədən ABŞ-a ötürülə bilər.</p>
+
+<h2>7. Telefonda saxlanma</h2>
+<p>Nəticələriniz telefonunuzda şifrələnmiş (AES-256) saxlanır. Şifrələmə açarı yalnız bu telefonun təhlükəsiz yaddaşındadır və buluda köçürülmür. Android-də tətbiq avtomatik backup-dan çıxarılıb.</p>
+
+<h2>8. Backup</h2>
+<p>İstəsəniz şifrəli backup faylı yarada bilərsiniz. Fayl <strong>sizin parolunuzla</strong> şifrələnir, serverə getmir və harada saxlamağı (iCloud Drive, Google Drive, kompüter) siz seçirsiniz. Parolu unutsanız fayl açıla bilməz və bərpa mümkün deyil.</p>
+
+<h2>9. İcazələr</h2>
+<p>Kamera (blankı çəkmək), şəkil kitabxanası (blank seçmək), bildirişlər (xatırlatmalar), Face ID (yalnız açarı qorumaq üçün, mümkün olduqda).</p>
+
+<h2>10. Nə etmirik</h2>
+<p>Reklam yoxdur, izləmə yoxdur, analitika və çökmə-hesabat xidməti yoxdur, məlumatınızı satmırıq və reklam üçün istifadə etmirik.</p>
+
+<h2>11. Datanızı silmək</h2>
+<p>Tətbiqdə "Bütün datanı sil" funksiyası telefondakı bütün məlumatı və açarları silir. Serverdə analiz məlumatı saxlanmadığı üçün orada silinəcək bir şey yoxdur. Əvvəl yaratdığınız backup faylı tətbiqdən kənardadır, onu özünüz silməlisiniz.</p>
+
+<h2>12. Uşaqlar</h2>
+<p>Tətbiq 18 yaşdan yuxarı istifadəçilər üçündür.</p>
+
+<h2>13. Dəyişikliklər və əlaqə</h2>
+<p>Siyasət dəyişəndə bu səhifə yenilənir. Suallar üçün: <a href="mailto:destek@beden.elgunshukurov.com">destek@beden.elgunshukurov.com</a>.</p>
+</body>
+</html>
